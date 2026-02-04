@@ -1,0 +1,6 @@
+edit_history.json
+edit_history.txt
+*.pyc
+__pycache__/
+.venv/
+venv/
